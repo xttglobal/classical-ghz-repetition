@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "A geometric lower bound for classical parallel repetition of the GHZ game: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/classical-ghz-repetition"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "GHZ game"
+  - "parallel repetition"
+  - "lattice points in a ball"
+  - "linear hash"
+  - "symmetric binary matrices"
+  - "sum–difference exponent"
