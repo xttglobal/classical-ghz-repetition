@@ -1,6 +1,6 @@
 # A geometric lower bound for classical parallel repetition of the GHZ game
 
-Paper: *A geometric lower bound for classical parallel repetition of the GHZ game* (link to be added).
+Paper: *A geometric lower bound for classical parallel repetition of the GHZ game* ([doi:10.5281/zenodo.24700092](https://doi.org/10.5281/zenodo.24700092)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

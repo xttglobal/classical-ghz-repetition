@@ -17,3 +17,14 @@ keywords:
   - "linear hash"
   - "symmetric binary matrices"
   - "sum–difference exponent"
+preferred-citation:
+  type: unpublished
+  title: "A geometric lower bound for classical parallel repetition of the GHZ game"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700092"
+  url: "https://doi.org/10.5281/zenodo.24700092"
+  year: 2026
